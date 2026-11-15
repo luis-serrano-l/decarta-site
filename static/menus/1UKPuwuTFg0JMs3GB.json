@@ -6,12 +6,16 @@
       "items": [
         {
           "name": "Delicious Bruschetta",
-          "description": "Toasted bread, tomato, basil, cheese",
+          "description": "Cold tomato",
           "price": 6.5
         },
         {
           "name": "Soup of the day",
-          "price": 50000
+          "price": 8
+        },
+        {
+          "name": "Gazpacho",
+          "price": 6.5
         }
       ]
     },
@@ -38,6 +42,10 @@
         {
           "name": "Tiramisu",
           "price": 6
+        },
+        {
+          "name": "Torrijas",
+          "price": 3.5
         }
       ]
     }
