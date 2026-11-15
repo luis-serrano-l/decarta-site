@@ -16,6 +16,11 @@
         {
           "name": "Gazpacho",
           "price": 6.5
+        },
+        {
+          "name": "Croquetas",
+          "description": "Cremosas",
+          "price": 12
         }
       ]
     },
