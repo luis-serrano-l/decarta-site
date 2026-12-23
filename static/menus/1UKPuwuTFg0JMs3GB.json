@@ -3,24 +3,16 @@
     {
       "id": "starters",
       "name": "Starters",
+      "description": "Something to share",
       "items": [
         {
-          "name": "Delicious Bruschetta",
-          "description": "Cold tomato",
+          "name": "Bruschetta",
+          "description": "Toasted bread, tomato, basil",
           "price": 6.5
         },
         {
           "name": "Soup of the day",
-          "price": 8
-        },
-        {
-          "name": "Gazpacho",
-          "price": 6.5
-        },
-        {
-          "name": "Croquetas",
-          "description": "Cremosas",
-          "price": 12
+          "price": 5
         }
       ]
     },
@@ -29,7 +21,7 @@
       "name": "Main dishes",
       "items": [
         {
-          "name": "Grilled sexy sea bass",
+          "name": "Grilled sea bass",
           "description": "With lemon and seasonal vegetables",
           "price": 18.9
         },
@@ -47,10 +39,6 @@
         {
           "name": "Tiramisu",
           "price": 6
-        },
-        {
-          "name": "Torrijas",
-          "price": 3.5
         }
       ]
     }
