@@ -39,6 +39,10 @@
         {
           "name": "Tiramisu",
           "price": 6
+        },
+        {
+          "name": "Torrijas",
+          "price": 4
         }
       ]
     }
